@@ -1,4 +1,6 @@
-# dsh-skill: repo-security-toolkit
+# dsh-repo-security-toolkit
+
+> **技能名是 `repo-security-toolkit`**（不是仓库名 `dsh-repo-security-toolkit`）。在 DSH 里调用/检索请用技能名；本仓库只是安装包的发布载体。
 
 DeepSeek Harness（DSH）用户级全局技能：**422 个开源安全 / 逆向 / 抓包 / 反代 / 自动化仓库的去重索引 + 选型方法 + 验证流程**。
 
@@ -30,8 +32,8 @@ dsh-skill/
 ### Windows（推荐）
 
 ```cmd
-git clone https://github.com/cat-clash/dsh-skill.git
-cd dsh-skill
+git clone https://github.com/nircikt/dsh-repo-security-toolkit.git
+cd dsh-repo-security-toolkit
 install.cmd
 ```
 
@@ -44,8 +46,8 @@ python install.py
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/cat-clash/dsh-skill.git
-cd dsh-skill
+git clone https://github.com/nircikt/dsh-repo-security-toolkit.git
+cd dsh-repo-security-toolkit
 chmod +x install.sh
 ./install.sh
 ```
@@ -95,7 +97,8 @@ python install.py --uninstall
 
 ## 版本
 
-- v1.0.0（2026-12-04）：422 仓库索引 + 470 卡片快照 + 跨平台安装器
+- v1.0.1（2026-12-04）：仓库改名 dsh-repo-security-toolkit；README 顶部加技能名提示
+- v1.0.0（2026-12-04）：422 仓库索引 + 470 卡片快照 + 跨平台安装器 + MIT
 
 ## 许可
 
