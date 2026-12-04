@@ -1,0 +1,8 @@
+# Dev files
+__pycache__/
+*.pyc
+*.bak
+.DS_Store
+Thumbs.db
+
+# Note: knowledge-snapshot/_unreachable.md is intentional content, keep it.

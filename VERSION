@@ -1,0 +1,8 @@
+# dsh-skill v1.0.0
+
+name: repo-security-toolkit
+release: 2026-12-04
+index_lines: 422
+cards: 470
+categories: 13
+installer: install.py / install.cmd / install.sh
